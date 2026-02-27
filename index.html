@@ -3,121 +3,164 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
-  <title>Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  <title>Stephanie Wangari | Portfolio</title>
 
   <style>
-    section {
-      padding: 80px 0;
+    html {
+      scroll-behavior: smooth;
     }
+
+    section {
+      padding: 100px 0;
+    }
+
+   
+    .vintage-bg {
+      background: linear-gradient(135deg, #faf8fa, #bc5297);
+    }
+
     #home {
-      background: linear-gradient(to right, #0d6efd, #6610f2);
-      color: white;
+      background: linear-gradient(to right, #e00da5, #1c29b9);
+      color: rgb(255, 255, 255);
       height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
     }
-    #projects{
-      background: linear-gradient(to right, #0d6efd, #6610f2);
 
-    }
-    #contact{
-      background: linear-gradient(to right, #0d6efd, #6610f2);
-
+    #projects, #contact {
+      background: linear-gradient(to right, #2e1872, #b62c7a);
+      color: rgb(255, 255, 255);
     }
 
     .project-img {
-  height: 220px;          
-  object-fit: cover;    
-  width: 100%;         
-}
+      height: 220px;
+      object-fit: cover;
+      width: 100%;
+    }
 
-.project-card {
-  height: 100%;        
-}
+    .project-card {
+      height: 100%;
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .progress {
+      height: 20px;
+    }
 
   </style>
 </head>
 
-<body>
+<body class="vintage-bg">
 
-<!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg bg-primary navbar-dark fixed-top">
-  <div class="container-fluid">
-    <a href="#" class="navbar-brand">
-      <img src="images/1144760.png" width="45" height="45" alt="logo" />
-    </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText">
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Stephanie Wangari</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
       <span class="navbar-toggler-icon"></span>
     </button>
 
-    <div class="collapse navbar-collapse" id="navbarText">
+    <div class="collapse navbar-collapse" id="navbarNav">
       <div class="navbar-nav ms-auto">
-        <a class="nav-item nav-link active" href="#home">Home</a>
-        <a class="nav-item nav-link" href="#about">About</a>
-        <a class="nav-item nav-link" href="#projects">Projects</a>
-        <a class="nav-item nav-link" href="#skills">Skills</a>
-        <a class="nav-item nav-link" href="#contact">Contact Me</a>
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#contact">Contact</a>
       </div>
     </div>
   </div>
 </nav>
 
-<!-- HOME SECTION -->
+
+
 <section id="home">
   <div class="container">
-    <h1 class="display-4 fw-bold">My Portfolio</h1>
-    <p class="lead">I’m Stephanie, a Web Developer specializing in creating modern and responsive websites.</p>
-    <a href="#projects" class="btn btn-light btn-lg mt-3">View My Work (My work!!!!!)</a>
+    <h1 class="display-3 fw-bold">Hi, I’m Stephanie! :)</h1>
+    <p class="lead mt-3">
+      Azure Cloud Specialist • Software Developer • Tech Professional at Computer Revolution Africa Group (CRAG)
+    </p>
+    <a href="#projects" class="btn btn-light btn-lg mt-4 shadow">
+      View My Work
+    </a>
   </div>
 </section>
 
-<!-- ABOUT SECTION -->
+
+
+
 <section id="about">
   <div class="container">
-    <h1 class="text-center fw-bold mb-4">About <span class="text-primary">Me</span></h1>
+    <h1 class="text-center fw-bold mb-5">About <span class="text-primary">Me</span></h1>
 
     <div class="row align-items-center">
       <div class="col-md-4">
-        <img src="images/WhatsApp Image 2025-11-21 at 19.21.44_d9156da3.jpg" alt="Profile" class="img-fluid rounded-end-5 shadow">
+        <img src="images/WhatsApp Image 2025-11-21 at 19.21.44_d9156da3.jpg"
+             class="img-fluid rounded-5 shadow-lg">
       </div>
 
       <div class="col-md-8">
         <p class="fs-5">
-          Hi! I am Stephanie Wangari, a passionate web developer with experience in building responsive
-          and visually appealing websites using HTML, CSS, JavaScript, and Bootstrap.
+          I am currently working at <strong>Computer Revolution Africa Group (CRAG)</strong>,
+          where I specialize in Microsoft Azure cloud solutions, Microsoft 365 deployments,
+          and enterprise digital transformation.
+        </p>
+
+        <p class="fs-5">
+          I graduated from <strong>Kabarak University (2021–2025)</strong> with a
+          Bachelor of Business and Information Technology.
+          I am also pursuing a Diploma in Software Engineering to strengthen my
+          full-stack development and system design expertise.
+        </p>
+
+        <p class="fs-5">
+          I am passionate about building scalable cloud systems and modern,
+          responsive web applications.
         </p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PROJECTS SECTION -->
-<section id="projects" class="bg-light">
+
+
+
+<section id="projects">
   <div class="container">
-    <h1 class="text-center fw-bold mb-5">My <span class="text-white">Projects</span></h1>
+    <h1 class="text-center fw-bold mb-5">My Projects</h1>
 
     <div class="row g-4">
 
       <div class="col-md-4">
         <div class="card shadow project-card">
-          <img src="images/Navigation.jpeg" class="card-img-top project-img">
+          <img src="images/luggage.jpeg" class="card-img-top project-img">
           <div class="card-body">
-            <h5 class="card-title">Project One</h5>
-            <p>Campus Navigation Website "CampusNav".</p>
+            <h5 class="card-title">Luggage Tracking App</h5>
+            <p class="card-text">
+              A Flutter & Firebase-based mobile application enabling real-time luggage tracking.
+            </p>
           </div>
         </div>
       </div>
 
       <div class="col-md-4">
         <div class="card shadow project-card">
-          <img src="images/luggage.jpeg" class="card-img-top project-img">
+          <img src="images/Navigation.jpeg" class="card-img-top project-img">
           <div class="card-body">
-            <h5 class="card-title">Project Two</h5>
-            <p>Luggage Tracker.</p>
+            <h5 class="card-title">Campus Navigation System</h5>
+            <p class="card-text">
+              A web-based navigation platform helping students navigate between buildings and services.
+            </p>
           </div>
         </div>
       </div>
@@ -126,8 +169,10 @@
         <div class="card shadow project-card">
           <img src="images/boot.jpeg" class="card-img-top project-img">
           <div class="card-body">
-            <h5 class="card-title">Project Three</h5>
-            <p>Full landing page built with Bootstrap.</p>
+            <h5 class="card-title">Azure Deployment Project</h5>
+            <p class="card-text">
+              Assisted in configuring secure Azure cloud environments and hybrid connectivity.
+            </p>
           </div>
         </div>
       </div>
@@ -136,46 +181,44 @@
   </div>
 </section>
 
-<!-- SKILLS SECTION -->
+
+
+
 <section id="skills">
   <div class="container">
-    <h1 class="text-center fw-bold mb-5">My <span class="text-primary">Skills</span></h1>
+    <h1 class="text-center fw-bold mb-5">Technical Skills</h1>
 
-    <div class="row g-4">
+    <div class="row g-4 text-center">
 
-      <div class="col-md-3 text-center">
-        <i class="bi bi-code-slash fs-1 text-primary"></i>
-        <h5 class="mt-2">HTML</h5>
-        <p class="small text-muted">Semantic structure • Accessibility • Forms • SEO-friendly markup</p>
+      <div class="col-md-3">
+        <i class="bi bi-cloud fs-1 text-primary"></i>
+        <h5 class="mt-2">Microsoft Azure</h5>
         <div class="progress">
-          <div class="progress-bar bg-primary" style="width: 95%;">95%</div>
+          <div class="progress-bar bg-primary" style="width: 90%;"></div>
         </div>
       </div>
 
-      <div class="col-md-3 text-center">
-        <i class="bi bi-bootstrap fs-1 text-primary"></i>
+      <div class="col-md-3">
+        <i class="bi bi-bootstrap fs-1 text-purple"></i>
         <h5 class="mt-2">Bootstrap</h5>
-        <p class="small text-muted">Responsive design • Components • Grid system • Utility classes</p>
         <div class="progress">
-          <div class="progress-bar bg-primary" style="width: 90%;">90%</div>
+          <div class="progress-bar bg-success" style="width: 85%;"></div>
         </div>
       </div>
 
-      <div class="col-md-3 text-center">
+      <div class="col-md-3">
         <i class="bi bi-filetype-js fs-1 text-warning"></i>
         <h5 class="mt-2">JavaScript</h5>
-        <p class="small text-muted">DOM manipulation • Events • APIs • Interactive UI features</p>
         <div class="progress">
-          <div class="progress-bar bg-warning" style="width: 80%;">80%</div>
+          <div class="progress-bar bg-warning" style="width: 80%;"></div>
         </div>
       </div>
 
-      <div class="col-md-3 text-center">
-        <i class="bi bi-laptop fs-1 text-success"></i>
-        <h5 class="mt-2">Responsive Design</h5>
-        <p class="small text-muted">Mobile-first • Flexbox • Media queries • Cross-device layout</p>
+      <div class="col-md-3">
+        <i class="bi bi-code-slash fs-1 text-dark"></i>
+        <h5 class="mt-2">React & Java</h5>
         <div class="progress">
-          <div class="progress-bar bg-success" style="width: 92%;">92%</div>
+          <div class="progress-bar bg-dark" style="width: 75%;"></div>
         </div>
       </div>
 
@@ -184,43 +227,42 @@
 </section>
 
 
-<!-- CONTACT SECTION -->
-<section id="contact" class="bg-light">
+
+
+<section id="contact">
   <div class="container">
-    <h1 class="text-center fw-bold mb-5">Contact <span class="text-white">Me</span></h1>
+    <h1 class="text-center fw-bold mb-5">Contact Me</h1>
 
     <form class="row g-3">
       <div class="col-md-6">
-        <label class="form-label">Enter Name</label>
-        <input type="text" class="form-control" />
+        <input type="text" class="form-control" placeholder="Your Name">
       </div>
 
       <div class="col-md-6">
-        <label class="form-label">Enter Email</label>
-        <input type="email" class="form-control" />
+        <input type="email" class="form-control" placeholder="Your Email">
       </div>
 
       <div class="col-12">
-        <label class="form-label">Message</label>
-        <textarea class="form-control" rows="4"></textarea>
+        <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
       </div>
 
-      <div class="col-12">
-        <button type="submit" class="btn btn-dark">Submit</button>
+      <div class="col-12 text-center">
+        <button type="submit" class="btn btn-light px-5">Send Message</button>
       </div>
     </form>
 
-    <h4 class="text-center mt-4 text-light">Follow Me</h4>
-    <div class="text-center">
-      <a href="#"><i class="bi bi-facebook fs-2" style="color:#1877F2"></i></a>
-      <a href="#"><i class="bi bi-instagram fs-2" style="color:#C13584"></i></a>
-      <a href="#"><i class="bi bi-whatsapp fs-2" style="color:#25D366"></i></a>
-      <a href="#"><i class="bi bi-linkedin fs-2" style="color:#0077B5"></i></a>
+    <div class="text-center mt-5">
+      <a href="#"><i class="bi bi-linkedin fs-3 me-3 text-white"></i></a>
+      <a href="#"><i class="bi bi-github fs-3 me-3 text-white"></i></a>
+      <a href="#"><i class="bi bi-envelope fs-3 text-white"></i></a>
     </div>
+
+    <p class="text-center mt-4 small">
+      © 2026 Stephanie Wangari | Built with Bootstrap 5
+    </p>
   </div>
 </section>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
